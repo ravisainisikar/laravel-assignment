@@ -1,0 +1,42 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+time-log-app/.env
+time-log-app/.env.backup
+time-log-app/.env.production
+time-log-app/README.md
+
+# IDE / Editor files
+time-log-app/.fleet/
+time-log-app/.idea/
+time-log-app/.nova/
+time-log-app/.phpunit.cache/
+time-log-app/.vscode/
+time-log-app/.zed/
+
+# Cache / Local tool files
+time-log-app/.phpactor.json
+time-log-app/.phpunit.result.cache
+time-log-app/auth.json
+
+# Dependencies
+time-log-app/vendor/
+time-log-app/node_modules/
+
+# Build files
+time-log-app/public/build/
+time-log-app/public/hot
+time-log-app/public/storage
+
+# Laravel storage
+time-log-app/storage/*.key
+time-log-app/storage/pail/
+
+# Homestead
+time-log-app/Homestead.json
+time-log-app/Homestead.yaml
